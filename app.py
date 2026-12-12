@@ -16,7 +16,7 @@ def index():
     logs_list.append(f"[{time_now}] IP: {ip} | Устройство: {user_agent}")
     
     # Текст, который увидит он
-    return "Я не хочу с тобой воевать. Удали мои фото, и мы забудем друг друга."
+    return "Подключение к интернету не стабильно"
 
 @app.route('/admin')
 def admin():
